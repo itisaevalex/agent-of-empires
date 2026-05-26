@@ -1,7 +1,7 @@
 //! Long-lived `tmux -C` control-mode client.
 //!
 //! Background and contract live in
-//! [issue #1485](https://github.com/njbrake/agent-of-empires/issues/1485).
+//! [issue #1485](https://github.com/agent-of-empires/agent-of-empires/issues/1485).
 //! Short version: live-send mode polls `tmux capture-pane` at ~60Hz and
 //! issues a `tmux send-keys` per coalesced keystroke batch. The
 //! historical implementation forked a fresh `tmux` process for every
